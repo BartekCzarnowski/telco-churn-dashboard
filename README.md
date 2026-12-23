@@ -1,7 +1,5 @@
 # Telco Customer Churn – Python & SQL Project
 
-**Live app (Streamlit Community Cloud):** https://YOUR-APP-NAME.streamlit.app  ← *replace after deployment*
-
 ## Problem formulation
 
 A telecom company loses customers every month (churn). The goal of this project is to answer:
