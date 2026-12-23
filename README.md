@@ -34,9 +34,6 @@ could use to target retention offers.
 | `.streamlit/config.toml` | Streamlit colour theme, matching the plot colours. |
 | `requirements.txt` | Required Python packages. |
 
-Note: to keep the project simple, passwords are stored in the database as plain text.
-A real application would store only password hashes.
-
 ## Recommended execution order
 
 Open a terminal **in the project folder** and run:
@@ -74,15 +71,6 @@ Recommended order for reading the code:
 5. Use the filters in the sidebar and the chart selectors. The **Admin panel** tab shows data
    from the database.
 
-## Deployment (Streamlit Community Cloud)
-
-1. Push the project folder to a public GitHub repository.
-2. Go to https://share.streamlit.io, sign in with GitHub and click **Create app**.
-3. Choose the repository, branch `main` and main file `app.py`, then **Deploy**.
-4. Paste the public link at the top of this README.
-
-On Streamlit Community Cloud the database file is stored on a temporary disk, so registered
-users and login history are reset when the app restarts.
 
 ## Key findings
 
